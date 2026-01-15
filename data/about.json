@@ -1,0 +1,40 @@
+{
+  "_instructions": "About section.",
+  "sectionTitle": "About Me",
+  "image": "assets/images/profile.jpg",
+  "paragraphs": [
+    "Analytical and results-driven Data Analyst with 2 years of experience in data transformation, automation, and visualization across diverse business environments. Proficient in SQL, Python, and Tableau with hands-on expertise using Snowflake, Databricks, Redshift, and BigQuery for large-scale analytics.",
+    "Experienced in designing optimized data workflows using AWS services (S3, Lambda, Glue, Redshift) and PostgreSQL performance tuning. Skilled in data storytelling, statistical analysis, and delivering actionable insights that drive informed decision-making and operational efficiency."
+  ],
+  "statistics": [
+    {
+      "icon": "fas fa-project-diagram",
+      "value": "14+",
+      "label": "Projects Completed",
+      "color": "#FF6B6B"
+    },
+    {
+      "icon": "fas fa-briefcase",
+      "value": "3+",
+      "label": "Years Experience",
+      "color": "#4ECDC4"
+    },
+    {
+      "icon": "fas fa-code",
+      "value": "29+",
+      "label": "Technologies",
+      "color": "#FFE66D"
+    },
+    {
+      "icon": "fas fa-award",
+      "value": "2+",
+      "label": "Certifications",
+      "color": "#A8DADC"
+    }
+  ],
+  "downloadCV": {
+    "text": "Download Resume",
+    "href": "assets/files/resume.pdf",
+    "icon": "fas fa-download"
+  }
+}

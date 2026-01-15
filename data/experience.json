@@ -1,0 +1,53 @@
+{
+  "_instructions": "Add your work experience here. Copy the experience object for each job.",
+  "sectionTitle": "Professional Experience",
+  "experiences": [
+    {
+      "title": "Data Analyst / Business Intelligence Consultant",
+      "company": "KPMG",
+      "period": "Oct 2022 – Oct 2024",
+      "location": "",
+      "description": "- Designed and automated end-to-end data pipelines using SQL, Python, and AWS Glue for business analytics workflows.\n- Developed Tableau dashboards visualizing KPIs, customer segmentation, and performance trends, improving reporting efficiency by 40%.\n- Leveraged Snowflake and Databricks for scalable data transformations and real-time insights across multiple datasets.\n- Conducted PostgreSQL performance tuning and query optimization, enhancing dashboard response times.\n- Collaborated with business stakeholders to translate analytical findings into actionable business recommendations.\n- Managed data validation, cleansing, and transformation processes ensuring accuracy across reporting layers.\n- Worked with AWS services (S3, Lambda, Redshift) to support data ingestion, transformation, and reporting.",
+      "responsibilities": [
+        "- Designed and automated end-to-end data pipelines using SQL, Python, and AWS Glue for business analytics workflows",
+        "- Developed Tableau dashboards visualizing KPIs, customer segmentation, and performance trends, improving reporting efficiency by 40%",
+        "- Leveraged Snowflake and Databricks for scalable data transformations and real-time insights across multiple datasets",
+        "- Conducted PostgreSQL performance tuning and query optimization, enhancing dashboard response times",
+        "- Collaborated with business stakeholders to translate analytical findings into actionable business recommendations",
+        "- Managed data validation, cleansing, and transformation processes ensuring accuracy across reporting layers",
+        "- Worked with AWS services (S3, Lambda, Redshift) to support data ingestion, transformation, and reporting"
+      ]
+    },
+    {
+      "title": "AI Developer / Associate Consultant",
+      "company": "KPMG",
+      "period": "Jun 2021 – Oct 2022",
+      "location": "",
+      "description": "- Developed Python-based ETL pipelines to automate data ingestion from APIs and cloud databases into Snowflake and Redshift.\n- Implemented Databricks notebooks for data processing, modeling, and integration with analytical dashboards.\n- Designed data models in PostgreSQL and optimized schema structures for efficient analytical queries.\n- Built Tableau visualizations to monitor AI/ML model performance and data quality metrics.\n- Supported automation initiatives using AWS Lambda and Glue for seamless data movement and analytics.\n- Partnered with cross-functional teams to define KPIs, reporting standards, and automation requirements.\n- Improved operational analytics by delivering data-driven insights for business process optimization.",
+      "responsibilities": [
+        "- Developed Python-based ETL pipelines to automate data ingestion from APIs and cloud databases into Snowflake and Redshift",
+        "- Implemented Databricks notebooks for data processing, modeling, and integration with analytical dashboards",
+        "- Designed data models in PostgreSQL and optimized schema structures for efficient analytical queries",
+        "- Built Tableau visualizations to monitor AI/ML model performance and data quality metrics",
+        "- Supported automation initiatives using AWS Lambda and Glue for seamless data movement and analytics",
+        "- Partnered with cross-functional teams to define KPIs, reporting standards, and automation requirements",
+        "- Improved operational analytics by delivering data-driven insights for business process optimization"
+      ]
+    },
+    {
+      "title": "Java Support Engineer / Programmer Analyst",
+      "company": "Cognizant Softvision",
+      "period": "Mar 2018 – May 2021",
+      "location": "",
+      "description": "- Delivered SQL-based analysis and data extraction to support business and application teams in resolving production incidents.\n- Developed automation scripts using Python and Shell to streamline recurring reporting and data validation tasks, reducing manual work by 30%.\n- Designed Excel-based performance dashboards summarizing operational and incident metrics.\n- Collaborated with analytics teams to improve data quality, accuracy, and timeliness across business-critical systems.\n- Enhanced reporting workflows by implementing automated query execution and log parsing for daily performance tracking.\n- Contributed to end-to-end process documentation, ensuring knowledge transfer and workflow transparency.",
+      "responsibilities": [
+        "- Delivered SQL-based analysis and data extraction to support business and application teams in resolving production incidents",
+        "- Developed automation scripts using Python and Shell to streamline recurring reporting and data validation tasks, reducing manual work by 30%",
+        "- Designed Excel-based performance dashboards summarizing operational and incident metrics",
+        "- Collaborated with analytics teams to improve data quality, accuracy, and timeliness across business-critical systems",
+        "- Enhanced reporting workflows by implementing automated query execution and log parsing for daily performance tracking",
+        "- Contributed to end-to-end process documentation, ensuring knowledge transfer and workflow transparency"
+      ]
+    }
+  ]
+}

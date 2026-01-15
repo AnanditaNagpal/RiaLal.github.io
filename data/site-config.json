@@ -1,0 +1,26 @@
+{
+  "_instructions": "Site-wide configuration and meta tags.",
+  "title": "Ria Lal Kurisinkal | Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
+  "description": "Ria Lal Kurisinkal - Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms | Portfolio",
+  "keywords": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms, Portfolio, Ria Lal Kurisinkal",
+  "author": "Ria Lal Kurisinkal",
+  "siteName": "Ria Lal Kurisinkal",
+  "siteTitle": "Ria Lal Kurisinkal | Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
+  "meta": {
+    "title": "Ria Lal Kurisinkal | Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
+    "description": "Ria Lal Kurisinkal - Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms | Portfolio",
+    "author": "Ria Lal Kurisinkal",
+    "keywords": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms, Portfolio, Ria Lal Kurisinkal"
+  },
+  "branding": {
+    "name": "Ria Lal Kurisinkal",
+    "tagline": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
+    "logo": "/logo.png"
+  },
+  "settings": {
+    "year": 2026,
+    "enableAnimations": true,
+    "enableParticles": true,
+    "navbarScrollEffect": true
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "_instructions": "Add your projects.",
+  "sectionTitle": "Featured Work",
+  "projects": [
+    {
+      "title": "Retail Analytics – “Marketing That Matters”",
+      "description": "Analyzed 2,000+ retail transactions to identify customer purchase behavior and product performance trends.\nBuilt ETL pipelines using Python and automated data refresh workflows with AWS S3 and Lambda.\nDesigned Tableau dashboards to visualize category growth, RFM segmentation, and campaign effectiveness.\nApplied regression and correlation analysis to measure marketing impact and forecast sales.\nDelivered executive-level insights and reports to drive marketing strategy decisions.",
+      "longDescription": "Analyzed 2,000+ retail transactions to identify customer purchase behavior and product performance trends.\nBuilt ETL pipelines using Python and automated data refresh workflows with AWS S3 and Lambda.\nDesigned Tableau dashboards to visualize category growth, RFM segmentation, and campaign effectiveness.\nApplied regression and correlation analysis to measure marketing impact and forecast sales.\nDelivered executive-level insights and reports to drive marketing strategy decisions.",
+      "category": "Backend Development",
+      "technologies": [
+        "Python",
+        "AWS S3",
+        "AWS Lambda",
+        "Tableau"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#FF6B6B",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": true,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "github-slideshow",
+      "description": "A robot powered training repository :robot:",
+      "longDescription": "A robot powered training repository :robot:",
+      "category": "Data Science",
+      "technologies": [
+        "Ruby",
+        "HTML",
+        "Shell"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#4ECDC4",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/github-slideshow",
+      "demo": "https://lab.github.com/githubtraining/introduction-to-github",
+      "links": {
+        "github": "https://github.com/RiaLal/github-slideshow",
+        "demo": "https://lab.github.com/githubtraining/introduction-to-github",
+        "live": "https://lab.github.com/githubtraining/introduction-to-github"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "customer-churn-prediction",
+      "description": "Personal development project using industry best practices",
+      "longDescription": "Personal development project using industry best practices",
+      "category": "Backend Development",
+      "technologies": [
+        "Python"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#FFE66D",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/customer-churn-prediction",
+      "demo": "https://github.com/RiaLal/customer-churn-prediction",
+      "links": {
+        "github": "https://github.com/RiaLal/customer-churn-prediction",
+        "demo": "https://github.com/RiaLal/customer-churn-prediction",
+        "live": "https://github.com/RiaLal/customer-churn-prediction"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "mlops-end-to-end-project",
+      "description": "Personal development project using industry best practices",
+      "longDescription": "Personal development project using industry best practices",
+      "category": "Backend Development",
+      "technologies": [
+        "Jupyter Notebook",
+        "Python",
+        "HTML",
+        "Shell"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#A8DADC",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/mlops-end-to-end-project",
+      "demo": "https://github.com/RiaLal/mlops-end-to-end-project",
+      "links": {
+        "github": "https://github.com/RiaLal/mlops-end-to-end-project",
+        "demo": "https://github.com/RiaLal/mlops-end-to-end-project",
+        "live": "https://github.com/RiaLal/mlops-end-to-end-project"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "finances-database",
+      "description": "Personal development project using industry best practices",
+      "longDescription": "Personal development project using industry best practices",
+      "category": "Backend Development",
+      "technologies": [
+        "Jupyter Notebook",
+        "Python"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#B19CD9",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/finances-database",
+      "demo": "https://github.com/RiaLal/finances-database",
+      "links": {
+        "github": "https://github.com/RiaLal/finances-database",
+        "demo": "https://github.com/RiaLal/finances-database",
+        "live": "https://github.com/RiaLal/finances-database"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "data-pipelines-with-airflow",
+      "description": "Comprehensive project exploring software design patterns",
+      "longDescription": "Comprehensive project exploring software design patterns",
+      "category": "Backend Development",
+      "technologies": [
+        "Python"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#FF8B94",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/data-pipelines-with-airflow",
+      "demo": "https://github.com/RiaLal/data-pipelines-with-airflow",
+      "links": {
+        "github": "https://github.com/RiaLal/data-pipelines-with-airflow",
+        "demo": "https://github.com/RiaLal/data-pipelines-with-airflow",
+        "live": "https://github.com/RiaLal/data-pipelines-with-airflow"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "etl-validation-with-python-scripting",
+      "description": "Hands-on learning experience with modern frameworks",
+      "longDescription": "Hands-on learning experience with modern frameworks",
+      "category": "Backend Development",
+      "technologies": [
+        "Python"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#FF6B6B",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/etl-validation-with-python-scripting",
+      "demo": "https://github.com/RiaLal/etl-validation-with-python-scripting",
+      "links": {
+        "github": "https://github.com/RiaLal/etl-validation-with-python-scripting",
+        "demo": "https://github.com/RiaLal/etl-validation-with-python-scripting",
+        "live": "https://github.com/RiaLal/etl-validation-with-python-scripting"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "TestCase",
+      "description": "GitHub repository: TestCase",
+      "longDescription": "GitHub repository: TestCase",
+      "category": "Software Development",
+      "technologies": [
+        "Java"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#4ECDC4",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/TestCase",
+      "demo": "https://github.com/RiaLal/TestCase",
+      "links": {
+        "github": "https://github.com/RiaLal/TestCase",
+        "demo": "https://github.com/RiaLal/TestCase",
+        "live": "https://github.com/RiaLal/TestCase"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "SpringListener",
+      "description": "GitHub repository: SpringListener",
+      "longDescription": "GitHub repository: SpringListener",
+      "category": "Software Development",
+      "technologies": [
+        "Java"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#FFE66D",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/SpringListener",
+      "demo": "https://github.com/RiaLal/SpringListener",
+      "links": {
+        "github": "https://github.com/RiaLal/SpringListener",
+        "demo": "https://github.com/RiaLal/SpringListener",
+        "live": "https://github.com/RiaLal/SpringListener"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "Messaging_Test",
+      "description": "GitHub repository: Messaging_Test",
+      "longDescription": "GitHub repository: Messaging_Test",
+      "category": "Data Science",
+      "technologies": [
+        "Java",
+        "HTML"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#A8DADC",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/Messaging_Test",
+      "demo": "https://github.com/RiaLal/Messaging_Test",
+      "links": {
+        "github": "https://github.com/RiaLal/Messaging_Test",
+        "demo": "https://github.com/RiaLal/Messaging_Test",
+        "live": "https://github.com/RiaLal/Messaging_Test"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "Kacey",
+      "description": "GitHub repository: Kacey",
+      "longDescription": "GitHub repository: Kacey",
+      "category": "Software Development",
+      "technologies": [
+        "Java",
+        "Dockerfile"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#B19CD9",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/Kacey",
+      "demo": "https://github.com/RiaLal/Kacey",
+      "links": {
+        "github": "https://github.com/RiaLal/Kacey",
+        "demo": "https://github.com/RiaLal/Kacey",
+        "live": "https://github.com/RiaLal/Kacey"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "GAIC",
+      "description": "GitHub repository: GAIC",
+      "longDescription": "GitHub repository: GAIC",
+      "category": "Development",
+      "technologies": [],
+      "icon": "fas fa-project-diagram",
+      "color": "#FF8B94",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/GAIC",
+      "demo": "https://github.com/RiaLal/GAIC",
+      "links": {
+        "github": "https://github.com/RiaLal/GAIC",
+        "demo": "https://github.com/RiaLal/GAIC",
+        "live": "https://github.com/RiaLal/GAIC"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "Java-demo",
+      "description": "GitHub repository: Java-demo",
+      "longDescription": "GitHub repository: Java-demo",
+      "category": "Development",
+      "technologies": [],
+      "icon": "fas fa-project-diagram",
+      "color": "#FF6B6B",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/Java-demo",
+      "demo": "https://github.com/RiaLal/Java-demo",
+      "links": {
+        "github": "https://github.com/RiaLal/Java-demo",
+        "demo": "https://github.com/RiaLal/Java-demo",
+        "live": "https://github.com/RiaLal/Java-demo"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "KAMM-Demo",
+      "description": "GitHub repository: KAMM-Demo",
+      "longDescription": "GitHub repository: KAMM-Demo",
+      "category": "Development",
+      "technologies": [],
+      "icon": "fas fa-project-diagram",
+      "color": "#4ECDC4",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/KAMM-Demo",
+      "demo": "https://github.com/RiaLal/KAMM-Demo",
+      "links": {
+        "github": "https://github.com/RiaLal/KAMM-Demo",
+        "demo": "https://github.com/RiaLal/KAMM-Demo",
+        "live": "https://github.com/RiaLal/KAMM-Demo"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    }
+  ]
+}

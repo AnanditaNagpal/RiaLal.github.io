@@ -1,0 +1,39 @@
+{
+  "_instructions": "Add your education and certifications here.",
+  "sectionTitle": "Education & Certifications",
+  "certificationsTitle": "Certifications",
+  "education": [
+    {
+      "degree": "Certificate",
+      "school": "University of Illinois Chicago",
+      "institution": "University of Illinois Chicago",
+      "period": "Apr 2025",
+      "details": "",
+      "description": ""
+    },
+    {
+      "degree": "Bachelor of Engineering",
+      "school": "Visvesvaraya Technical University, India",
+      "institution": "Visvesvaraya Technical University, India",
+      "period": "Aug 2017",
+      "details": "",
+      "description": ""
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Microsoft Certified Azure AI Engineer – Associate",
+      "name": "Microsoft Certified Azure AI Engineer – Associate",
+      "issuer": "",
+      "date": "Aug 2024",
+      "icon": "fas fa-certificate"
+    },
+    {
+      "title": "Microsoft Certified Azure AI Fundamentals",
+      "name": "Microsoft Certified Azure AI Fundamentals",
+      "issuer": "",
+      "date": "Jul 2024",
+      "icon": "fas fa-certificate"
+    }
+  ]
+}
