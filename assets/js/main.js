@@ -271,7 +271,12 @@ async function loadSkills() {
                         <h3 class="skill-category-title">${category.category}</h3>
                     </div>
                     <div class="skill-list">
-                        ${category.skills.map(skill => `<span class="skill-tag">${skill}</span>`).join('')}
+                        ${category.skills.map(skill => `
+                            <div class="skill-item">
+                                ${skill.logo ? `<img src="${skill.logo}" alt="${skill.name}" class="skill-logo" onerror="this.style.display='none'">` : ''}
+                                <span class="skill-name">${skill.name}</span>
+                            </div>
+                        `).join('')}
                     </div>
                 </div>
             `).join('');
@@ -295,21 +300,30 @@ async function loadProjects() {
         // Render projects
         const projectsGrid = document.getElementById('projects-grid');
         if (projectsGrid && data.projects) {
-            projectsGrid.innerHTML = data.projects.map(project => `
+            projectsGrid.innerHTML = data.projects.map(project => {
+                // Limit tech tags to first 4
+                const techTags = project.technologies ? project.technologies.slice(0, 4) : [];
+                const extraTechCount = project.technologies ? project.technologies.length - 4 : 0;
+
+                return `
                 <div class="project-card">
-                    <div class="project-icon" style="background: ${project.color}">
-                        <i class="${project.icon}"></i>
+                    <div class="project-card-header">
+                        <div class="project-icon" style="background: ${project.color}">
+                            <i class="${project.icon}"></i>
+                        </div>
+                        ${project.category ? `<span class="project-category">${project.category}</span>` : ''}
                     </div>
                     <div class="project-header">
                         <h3 class="project-title">${project.title}</h3>
                     </div>
-                    <p class="project-description">${project.description}</p>
-                    ${project.technologies ? `
+                    <p class="project-description">${project.description.replace(/\n/g, ' ')}</p>
+                    ${techTags.length > 0 ? `
                         <div class="project-tech">
-                            ${project.technologies.map(tech => `<span class="tech-tag">${tech}</span>`).join('')}
+                            ${techTags.map(tech => `<span class="tech-tag">${tech}</span>`).join('')}
+                            ${extraTechCount > 0 ? `<span class="tech-tag tech-more">+${extraTechCount}</span>` : ''}
                         </div>
                     ` : ''}
-                    ${project.links ? `
+                    ${project.links && (project.links.github || project.links.demo) ? `
                         <div class="project-links">
                             ${project.links.github ? `
                                 <a href="${project.links.github}" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -320,23 +334,13 @@ async function loadProjects() {
                             ${project.links.demo ? `
                                 <a href="${project.links.demo}" target="_blank" rel="noopener noreferrer" class="project-link">
                                     <i class="fas fa-external-link-alt"></i>
-                                    Live Demo
+                                    Demo
                                 </a>
                             ` : ''}
                         </div>
                     ` : ''}
-                    ${project.stats ? `
-                        <div class="project-stats">
-                            ${Object.entries(project.stats).map(([key, value]) => `
-                                <div class="project-stat">
-                                    <span class="project-stat-value">${value}</span>
-                                    <span class="project-stat-label">${key}</span>
-                                </div>
-                            `).join('')}
-                        </div>
-                    ` : ''}
                 </div>
-            `).join('');
+            `}).join('');
         }
     } catch (error) {
         console.error('Error loading projects section:', error);
@@ -359,13 +363,19 @@ async function loadEducation() {
         if (educationGrid && data.education) {
             educationGrid.innerHTML = data.education.map(edu => `
                 <div class="education-card">
-                    <div class="education-icon" style="background: ${edu.color}20; color: ${edu.color}">
-                        <i class="${edu.icon}"></i>
-                    </div>
+                    ${edu.logo ? `
+                        <div class="education-logo">
+                            <img src="${edu.logo}" alt="${edu.institution}" />
+                        </div>
+                    ` : `
+                        <div class="education-icon" style="background: ${edu.color || '#667eea'}20; color: ${edu.color || '#667eea'}">
+                            <i class="${edu.icon || 'fas fa-graduation-cap'}"></i>
+                        </div>
+                    `}
                     <h3 class="education-degree">${edu.degree}</h3>
                     <p class="education-institution">${edu.institution}</p>
                     <p class="education-period">${edu.period}</p>
-                    <p class="education-description">${edu.description}</p>
+                    ${edu.description ? `<p class="education-description">${edu.description}</p>` : ''}
                     ${edu.achievements ? `
                         <ul class="education-achievements">
                             ${edu.achievements.map(achievement => `<li>${achievement}</li>`).join('')}
@@ -383,9 +393,15 @@ async function loadEducation() {
         if (certificationsGrid && data.certifications) {
             certificationsGrid.innerHTML = data.certifications.map(cert => `
                 <div class="certification-card">
-                    <div class="certification-icon" style="color: ${cert.color}">
-                        <i class="${cert.icon}"></i>
-                    </div>
+                    ${cert.logo ? `
+                        <div class="certification-logo">
+                            <img src="${cert.logo}" alt="${cert.issuer || 'Certification'}" />
+                        </div>
+                    ` : `
+                        <div class="certification-icon" style="color: ${cert.color || '#667eea'}">
+                            <i class="${cert.icon}"></i>
+                        </div>
+                    `}
                     <h4 class="certification-title">${cert.title}</h4>
                     <p class="certification-issuer">${cert.issuer}</p>
                     <p class="certification-date">${cert.date}</p>

@@ -7,9 +7,18 @@
       "icon": "fas fa-code",
       "color": "#FF6B6B",
       "skills": [
-        "Python",
-        "SQL",
-        "Shell"
+        {
+          "name": "Python",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+        },
+        {
+          "name": "SQL",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
+        },
+        {
+          "name": "Shell",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg"
+        }
       ]
     },
     {
@@ -17,32 +26,103 @@
       "icon": "fas fa-wrench",
       "color": "#4ECDC4",
       "skills": [
-        "Tableau",
-        "Excel",
-        "PowerPoint",
-        "Word",
-        "Jira",
-        "ServiceNow"
+        {
+          "name": "Tableau",
+          "logo": "https://cdn.worldvectorlogo.com/logos/tableau-software.svg"
+        },
+        {
+          "name": "Excel",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg"
+        },
+        {
+          "name": "PowerPoint",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg"
+        },
+        {
+          "name": "Jira",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"
+        },
+        {
+          "name": "ServiceNow",
+          "logo": "https://www.svgrepo.com/show/331595/servicenow.svg"
+        }
       ]
     },
     {
-      "category": "Technical Skills",
-      "icon": "fas fa-laptop-code",
+      "category": "Data & Cloud",
+      "icon": "fas fa-database",
+      "color": "#667eea",
+      "skills": [
+        {
+          "name": "Snowflake",
+          "logo": "https://www.svgrepo.com/show/354380/snowflake-icon.svg"
+        },
+        {
+          "name": "Databricks",
+          "logo": "https://www.svgrepo.com/show/331270/databricks.svg"
+        },
+        {
+          "name": "AWS",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
+        },
+        {
+          "name": "Azure",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"
+        },
+        {
+          "name": "BigQuery",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg"
+        },
+        {
+          "name": "Redshift",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+        }
+      ]
+    },
+    {
+      "category": "Databases",
+      "icon": "fas fa-server",
       "color": "#FFE66D",
       "skills": [
-        "Python (Pandas, NumPy, Matplotlib, Seaborn)",
-        "Snowflake",
-        "Databricks",
-        "Redshift",
-        "BigQuery",
-        "PostgreSQL (design & tuning)",
-        "MySQL",
-        "Oracle",
-        "AWS (S3, Glue, Lambda, Redshift)",
-        "Azure",
-        "Docker",
-        "Jenkins",
-        "Git"
+        {
+          "name": "PostgreSQL",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+        },
+        {
+          "name": "MySQL",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+        },
+        {
+          "name": "Oracle",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg"
+        },
+        {
+          "name": "MongoDB",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+        }
+      ]
+    },
+    {
+      "category": "DevOps & Tools",
+      "icon": "fas fa-cogs",
+      "color": "#A8DADC",
+      "skills": [
+        {
+          "name": "Docker",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+        },
+        {
+          "name": "Jenkins",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg"
+        },
+        {
+          "name": "Git",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+        },
+        {
+          "name": "GitHub",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+        }
       ]
     }
   ]
