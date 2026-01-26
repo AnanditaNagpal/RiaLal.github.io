@@ -4,7 +4,7 @@
   "name": "Ria Lal Kurisinkal",
   "title": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
   "summary": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms with 3+ years of experience specializing in Python, SQL, Shell.",
-  "avatarUrl": "/avatar.png",
+  "avatarUrl": "assets/images/profile.png",
   "tagline": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
   "highlights": [
     {
@@ -26,9 +26,16 @@
   "cta": {
     "buttons": [
       {
+        "text": "Download Resume",
+        "href": "assets/Ria_Lal_Resume.pdf",
+        "type": "primary",
+        "external": true,
+        "download": true
+      },
+      {
         "text": "Get In Touch",
         "href": "#contact",
-        "type": "primary",
+        "type": "secondary",
         "external": false
       },
       {
