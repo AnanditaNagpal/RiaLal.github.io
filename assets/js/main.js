@@ -98,6 +98,12 @@ async function loadHero() {
         const response = await fetch('data/hero.json');
         const data = await response.json();
 
+        // Render avatar
+        const avatarContainer = document.getElementById('hero-avatar');
+        if (avatarContainer && data.avatarUrl) {
+            avatarContainer.innerHTML = `<img src="${data.avatarUrl}" alt="${data.name}" class="avatar-image">`;
+        }
+
         // Set text content
         document.getElementById('hero-greeting').textContent = data.greeting;
         document.getElementById('hero-name').innerHTML = `${data.name.split(' ')[0]} <span>${data.name.split(' ').slice(1).join(' ')}</span>`;
@@ -120,7 +126,9 @@ async function loadHero() {
         const ctaContainer = document.getElementById('hero-cta');
         if (ctaContainer && data.cta && data.cta.buttons) {
             ctaContainer.innerHTML = data.cta.buttons.map(button => `
-                <a href="${button.href}" class="btn btn-${button.type}">
+                <a href="${button.href}" class="btn btn-${button.type}"
+                   ${button.external ? 'target="_blank" rel="noopener noreferrer"' : ''}
+                   ${button.download ? 'download' : ''}>
                     ${button.icon ? `<i class="${button.icon}"></i>` : ''}
                     ${button.text}
                 </a>
