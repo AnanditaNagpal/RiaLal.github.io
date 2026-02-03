@@ -1,18 +1,18 @@
 {
   "profile": {
     "name": "Ria Lal Kurisinkal",
-    "title": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
-    "bio": "Analytical and results-driven Data Analyst with 2 years of experience in data transformation, automation, and visualization across diverse business environments. Proficient in SQL, Python, and Tableau with hands-on expertise using Snowflake, Databricks, Redshift, and BigQuery for large-scale analytics. Experienced in designing optimized data workflows using AWS services (S3, Lambda, Glue, Redshift) and PostgreSQL performance tuning. Skilled in data storytelling, statistical analysis, and delivering actionable insights that drive informed decision-making and operational efficiency."
+    "title": "Data Analyst | Business Intelligence Analyst | Business Analyst",
+    "bio": "Data Analyst with 7+ years of experience delivering business intelligence solutions across consulting, enterprise, and SaaS environments. Designed and deployed logistics performance dashboards and built over 40 executive dashboards for 15+ clients, driving data-driven decisions. Proficient in SQL, Python, Power BI, Tableau, and Excel, with expertise in automating reporting, improving data quality, and early-stage data engineering."
   },
   "contact": {
-    "email": "riajoyal20@gmail.com",
+    "email": "rialalkurisinkal38@gmail.com",
     "phone": "224-529-8699",
     "githubUsername": "RiaLal",
     "linkedin": ""
   },
   "siteConfig": {
     "domain": "",
-    "title": "Ria Lal Kurisinkal - Portfolio",
-    "description": "Analytical and results-driven Data Analyst with 2 years of experience in data transformation, automation, and visualization across diverse business environments. Proficient in SQL, Python, and Tableau with hands-on expertise using Snowflake, Databricks, Redshift, and BigQuery for large-scale analytics. Experienced in designing optimized data workflows using AWS services (S3, Lambda, Glue, Redshift) and PostgreSQL performance tuning. Skilled in data storytelling, statistical analysis, and delivering actionable insights that drive informed decision-making and operational efficiency."
+    "title": "Ria Lal Kurisinkal - Data Analyst Portfolio",
+    "description": "Data Analyst with 7+ years of experience delivering business intelligence solutions. Expert in SQL, Python, Power BI, Tableau, and Excel. Built 40+ executive dashboards for 15+ clients."
   }
 }

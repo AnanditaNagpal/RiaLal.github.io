@@ -3,29 +3,49 @@
   "sectionTitle": "Skills & Technologies",
   "categories": [
     {
-      "category": "Programming Languages",
-      "icon": "fas fa-code",
+      "category": "Data Analysis & BI",
+      "icon": "fas fa-chart-line",
       "color": "#FF6B6B",
       "skills": [
-        {
-          "name": "Python",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-        },
         {
           "name": "SQL",
           "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
         },
         {
-          "name": "Shell",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg"
+          "name": "MySQL",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+        },
+        {
+          "name": "PostgreSQL",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+        },
+        {
+          "name": "SQL Server",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"
+        },
+        {
+          "name": "Python",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+        },
+        {
+          "name": "Pandas",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"
+        },
+        {
+          "name": "NumPy",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg"
         }
       ]
     },
     {
-      "category": "Tools & Platforms",
-      "icon": "fas fa-wrench",
+      "category": "Visualization & Reporting",
+      "icon": "fas fa-chart-bar",
       "color": "#4ECDC4",
       "skills": [
+        {
+          "name": "Power BI",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg"
+        },
         {
           "name": "Tableau",
           "logo": "https://cdn.worldvectorlogo.com/logos/tableau-software.svg"
@@ -35,93 +55,96 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg"
         },
         {
-          "name": "PowerPoint",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg"
-        },
-        {
-          "name": "Jira",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"
-        },
-        {
-          "name": "ServiceNow",
-          "logo": "https://www.svgrepo.com/show/331595/servicenow.svg"
+          "name": "Power Query",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg"
         }
       ]
     },
     {
-      "category": "Data & Cloud",
+      "category": "Analytics & Reporting",
       "icon": "fas fa-database",
       "color": "#667eea",
       "skills": [
         {
-          "name": "Snowflake",
-          "logo": "https://www.svgrepo.com/show/354380/snowflake-icon.svg"
+          "name": "Data Cleaning",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
         },
         {
-          "name": "Databricks",
-          "logo": "https://www.svgrepo.com/show/331270/databricks.svg"
+          "name": "EDA",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg"
         },
         {
-          "name": "AWS",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
+          "name": "KPI Tracking",
+          "logo": "https://cdn.worldvectorlogo.com/logos/tableau-software.svg"
         },
         {
-          "name": "Azure",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"
-        },
-        {
-          "name": "BigQuery",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg"
-        },
-        {
-          "name": "Redshift",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+          "name": "Statistical Analysis",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg"
         }
       ]
     },
     {
-      "category": "Databases",
+      "category": "Databases & Data Engineering",
       "icon": "fas fa-server",
       "color": "#FFE66D",
       "skills": [
         {
-          "name": "PostgreSQL",
+          "name": "ETL Pipelines",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg"
+        },
+        {
+          "name": "Data Warehousing",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
+        },
+        {
+          "name": "Relational Databases",
           "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
-        },
-        {
-          "name": "MySQL",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
-        },
-        {
-          "name": "Oracle",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg"
-        },
-        {
-          "name": "MongoDB",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
         }
       ]
     },
     {
-      "category": "DevOps & Tools",
-      "icon": "fas fa-cogs",
+      "category": "AI & Automation",
+      "icon": "fas fa-robot",
       "color": "#A8DADC",
       "skills": [
         {
-          "name": "Docker",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+          "name": "ChatGPT",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg"
         },
         {
-          "name": "Jenkins",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg"
+          "name": "Claude AI",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Claude_AI_logo.svg"
         },
         {
-          "name": "Git",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+          "name": "Microsoft Copilot",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Microsoft_365_Copilot_Icon.svg"
         },
+        {
+          "name": "Process Automation",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+        }
+      ]
+    },
+    {
+      "category": "Tools & Methodologies",
+      "icon": "fas fa-cogs",
+      "color": "#B19CD9",
+      "skills": [
         {
           "name": "GitHub",
           "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+        },
+        {
+          "name": "JIRA",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"
+        },
+        {
+          "name": "Confluence",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/confluence/confluence-original.svg"
+        },
+        {
+          "name": "Agile/Scrum",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"
         }
       ]
     }

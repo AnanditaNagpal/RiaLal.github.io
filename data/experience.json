@@ -3,50 +3,43 @@
   "sectionTitle": "Professional Experience",
   "experiences": [
     {
+      "title": "Junior Analyst",
+      "company": "NeuraScribe AI",
+      "period": "May 2025 – Present",
+      "location": "Remote, USA",
+      "description": "Analyzed and transformed data using SQL and Python to drive project decisions, enhancing data precision by 15% and increasing feature adoption by 22%.",
+      "responsibilities": [
+        "Developed and maintained interactive Power BI dashboards to track KPIs, usage metrics, and operational trends, equipping 12 stakeholders with real-time performance insights",
+        "Partnered with product and engineering teams to define reporting requirements and data metrics, creating 8 standardized reports across projects",
+        "Executed ad-hoc analysis to address stakeholder questions related to product strategy, delivering insights to 15 stakeholders and enabling data-driven decision-making",
+        "Leveraged AI tools (ChatGPT, Claude) to accelerate data analysis workflows and automate report generation, reducing analysis time by 25%",
+        "Automated data extraction and transformation processes using Python, reducing manual effort and improving data pipeline efficiency by 8 hours per week"
+      ]
+    },
+    {
       "title": "Data Analyst / Business Intelligence Consultant",
       "company": "KPMG",
-      "period": "Oct 2022 – Oct 2024",
-      "location": "",
-      "description": "- Designed and automated end-to-end data pipelines using SQL, Python, and AWS Glue for business analytics workflows.\n- Developed Tableau dashboards visualizing KPIs, customer segmentation, and performance trends, improving reporting efficiency by 40%.\n- Leveraged Snowflake and Databricks for scalable data transformations and real-time insights across multiple datasets.\n- Conducted PostgreSQL performance tuning and query optimization, enhancing dashboard response times.\n- Collaborated with business stakeholders to translate analytical findings into actionable business recommendations.\n- Managed data validation, cleansing, and transformation processes ensuring accuracy across reporting layers.\n- Worked with AWS services (S3, Lambda, Redshift) to support data ingestion, transformation, and reporting.",
+      "period": "Jun 2021 – Oct 2024",
+      "location": "Bengaluru, India",
+      "description": "Architected BI solutions for finance, healthcare, and retail clients using Tableau and Python (Pandas), boosting data integrity by 25% and stakeholder satisfaction by 30%.",
       "responsibilities": [
-        "- Designed and automated end-to-end data pipelines using SQL, Python, and AWS Glue for business analytics workflows",
-        "- Developed Tableau dashboards visualizing KPIs, customer segmentation, and performance trends, improving reporting efficiency by 40%",
-        "- Leveraged Snowflake and Databricks for scalable data transformations and real-time insights across multiple datasets",
-        "- Conducted PostgreSQL performance tuning and query optimization, enhancing dashboard response times",
-        "- Collaborated with business stakeholders to translate analytical findings into actionable business recommendations",
-        "- Managed data validation, cleansing, and transformation processes ensuring accuracy across reporting layers",
-        "- Worked with AWS services (S3, Lambda, Redshift) to support data ingestion, transformation, and reporting"
+        "Built supply chain analytics dashboards tracking inventory turnover, on-time delivery rates, and order fulfillment metrics, improving on-time delivery by 18% for retail clients",
+        "Designed interactive Power BI and Tableau dashboards for executive reporting, cutting report generation time by 50% and enabling faster decision-making",
+        "Crafted advanced SQL queries in SQL Server to extract and transform large datasets, uncovering 15 key performance trends for clients",
+        "Streamlined recurring reports using Excel and Python, reducing manual reporting effort by 30%+",
+        "Validated data with Python (Pandas) scripts, improving data reliability by 25% through reconciliation and quality audits"
       ]
     },
     {
-      "title": "AI Developer / Associate Consultant",
-      "company": "KPMG",
-      "period": "Jun 2021 – Oct 2022",
-      "location": "",
-      "description": "- Developed Python-based ETL pipelines to automate data ingestion from APIs and cloud databases into Snowflake and Redshift.\n- Implemented Databricks notebooks for data processing, modeling, and integration with analytical dashboards.\n- Designed data models in PostgreSQL and optimized schema structures for efficient analytical queries.\n- Built Tableau visualizations to monitor AI/ML model performance and data quality metrics.\n- Supported automation initiatives using AWS Lambda and Glue for seamless data movement and analytics.\n- Partnered with cross-functional teams to define KPIs, reporting standards, and automation requirements.\n- Improved operational analytics by delivering data-driven insights for business process optimization.",
-      "responsibilities": [
-        "- Developed Python-based ETL pipelines to automate data ingestion from APIs and cloud databases into Snowflake and Redshift",
-        "- Implemented Databricks notebooks for data processing, modeling, and integration with analytical dashboards",
-        "- Designed data models in PostgreSQL and optimized schema structures for efficient analytical queries",
-        "- Built Tableau visualizations to monitor AI/ML model performance and data quality metrics",
-        "- Supported automation initiatives using AWS Lambda and Glue for seamless data movement and analytics",
-        "- Partnered with cross-functional teams to define KPIs, reporting standards, and automation requirements",
-        "- Improved operational analytics by delivering data-driven insights for business process optimization"
-      ]
-    },
-    {
-      "title": "Java Support Engineer / Programmer Analyst",
+      "title": "Programmer Analyst",
       "company": "Cognizant Softvision",
       "period": "Mar 2018 – May 2021",
-      "location": "",
-      "description": "- Delivered SQL-based analysis and data extraction to support business and application teams in resolving production incidents.\n- Developed automation scripts using Python and Shell to streamline recurring reporting and data validation tasks, reducing manual work by 30%.\n- Designed Excel-based performance dashboards summarizing operational and incident metrics.\n- Collaborated with analytics teams to improve data quality, accuracy, and timeliness across business-critical systems.\n- Enhanced reporting workflows by implementing automated query execution and log parsing for daily performance tracking.\n- Contributed to end-to-end process documentation, ensuring knowledge transfer and workflow transparency.",
+      "location": "Bengaluru, India",
+      "description": "Constructed Power BI dashboards for client applications and internal teams, transforming raw data into actionable insights that improved decision-making speed by 40%.",
       "responsibilities": [
-        "- Delivered SQL-based analysis and data extraction to support business and application teams in resolving production incidents",
-        "- Developed automation scripts using Python and Shell to streamline recurring reporting and data validation tasks, reducing manual work by 30%",
-        "- Designed Excel-based performance dashboards summarizing operational and incident metrics",
-        "- Collaborated with analytics teams to improve data quality, accuracy, and timeliness across business-critical systems",
-        "- Enhanced reporting workflows by implementing automated query execution and log parsing for daily performance tracking",
-        "- Contributed to end-to-end process documentation, ensuring knowledge transfer and workflow transparency"
+        "Strengthened data quality through data profiling, cleansing, and documentation, ensuring data reliability for reporting and analysis, raising data accuracy by 35%",
+        "Produced client-facing dashboards using Power BI, visualizing key performance indicators and improving reporting efficiency, increasing client satisfaction with reporting by 25%",
+        "Supported data validation, cleansing, and transformation processes to ensure data accuracy across reporting layers"
       ]
     }
   ]
