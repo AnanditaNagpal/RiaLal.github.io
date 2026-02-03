@@ -1,21 +1,21 @@
 {
   "_instructions": "Add your projects.",
-  "sectionTitle": "Featured Work",
+  "sectionTitle": "Featured Projects",
   "projects": [
     {
-      "title": "Retail Analytics – “Marketing That Matters”",
-      "description": "Analyzed 2,000+ retail transactions to identify customer purchase behavior and product performance trends.\nBuilt ETL pipelines using Python and automated data refresh workflows with AWS S3 and Lambda.\nDesigned Tableau dashboards to visualize category growth, RFM segmentation, and campaign effectiveness.\nApplied regression and correlation analysis to measure marketing impact and forecast sales.\nDelivered executive-level insights and reports to drive marketing strategy decisions.",
-      "longDescription": "Analyzed 2,000+ retail transactions to identify customer purchase behavior and product performance trends.\nBuilt ETL pipelines using Python and automated data refresh workflows with AWS S3 and Lambda.\nDesigned Tableau dashboards to visualize category growth, RFM segmentation, and campaign effectiveness.\nApplied regression and correlation analysis to measure marketing impact and forecast sales.\nDelivered executive-level insights and reports to drive marketing strategy decisions.",
-      "category": "Backend Development",
+      "title": "KPI Tracking & Business Insights Dashboard",
+      "description": "Engineered interactive dashboards for KPI tracking, trend analysis, and business insights, improving decision-making speed by 35%. Built comprehensive reporting solutions for executive stakeholders.",
+      "longDescription": "Engineered interactive dashboards for KPI tracking, trend analysis, and business insights, improving decision-making speed by 35%. Built comprehensive reporting solutions for executive stakeholders using Power BI and Tableau.",
+      "category": "Data Analytics",
       "technologies": [
-        "Python",
-        "AWS S3",
-        "AWS Lambda",
-        "Tableau"
+        "Power BI",
+        "Tableau",
+        "SQL",
+        "Python"
       ],
-      "icon": "fas fa-project-diagram",
+      "icon": "fas fa-chart-line",
       "color": "#FF6B6B",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&q=80&fit=crop",
       "featured": true,
       "github": "",
       "demo": "",
@@ -26,321 +26,246 @@
       },
       "stats": {
         "status": "Completed",
-        "year": "2026"
+        "year": "2025"
       }
     },
     {
-      "title": "github-slideshow",
-      "description": "A robot powered training repository :robot:",
-      "longDescription": "A robot powered training repository :robot:",
-      "category": "Data Science",
+      "title": "Sustainability Analytics Project",
+      "description": "Spearheaded sustainability analytics project analyzing waste reduction opportunities, identifying potential 12% reduction in packaging waste and 8% decrease in carbon footprint.",
+      "longDescription": "Spearheaded sustainability analytics project analyzing waste reduction opportunities, identifying potential 12% reduction in packaging waste and 8% decrease in carbon footprint. Used advanced data modeling to uncover environmental impact insights.",
+      "category": "Data Analytics",
       "technologies": [
-        "Ruby",
-        "HTML",
-        "Shell"
+        "Python",
+        "Pandas",
+        "Tableau",
+        "Excel"
       ],
-      "icon": "fas fa-brain",
+      "icon": "fas fa-leaf",
       "color": "#4ECDC4",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/github-slideshow",
-      "demo": "https://lab.github.com/githubtraining/introduction-to-github",
+      "image": "https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=600&h=400&q=80&fit=crop",
+      "featured": true,
+      "github": "",
+      "demo": "",
       "links": {
-        "github": "https://github.com/RiaLal/github-slideshow",
-        "demo": "https://lab.github.com/githubtraining/introduction-to-github",
-        "live": "https://lab.github.com/githubtraining/introduction-to-github"
+        "github": "",
+        "demo": "",
+        "live": ""
       },
       "stats": {
         "status": "Completed",
-        "year": "2026"
+        "year": "2025"
       }
     },
     {
-      "title": "customer-churn-prediction",
-      "description": "Personal development project using industry best practices",
-      "longDescription": "Personal development project using industry best practices",
-      "category": "Backend Development",
+      "title": "End-to-End Data Analysis & Cost Optimization",
+      "description": "Directed end-to-end data analysis projects, including data cleaning, EDA, SQL analysis, identifying cost savings of $15,000 through actionable insights.",
+      "longDescription": "Directed end-to-end data analysis projects, including data cleaning, exploratory data analysis, SQL-based analysis, identifying cost savings of $15,000 through actionable insights for business stakeholders.",
+      "category": "Business Intelligence",
       "technologies": [
-        "Python"
+        "SQL",
+        "Python",
+        "Excel",
+        "Power BI"
       ],
-      "icon": "fas fa-project-diagram",
+      "icon": "fas fa-dollar-sign",
       "color": "#FFE66D",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&q=80&fit=crop",
+      "featured": true,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2024"
+      }
+    },
+    {
+      "title": "Python Data Analysis Notebooks",
+      "description": "Coded Python-based analysis notebooks showcasing real-world datasets and reporting workflows, processing datasets with 2 million+ records.",
+      "longDescription": "Coded Python-based analysis notebooks showcasing real-world datasets and reporting workflows, processing datasets with 2 million+ records. Demonstrated expertise in Pandas, NumPy, and data visualization libraries.",
+      "category": "Data Engineering",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Jupyter"
+      ],
+      "icon": "fas fa-database",
+      "color": "#A8DADC",
+      "image": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=400&q=80&fit=crop",
+      "featured": true,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2024"
+      }
+    },
+    {
+      "title": "Supply Chain Analytics Dashboard",
+      "description": "Built supply chain analytics dashboards tracking inventory turnover, on-time delivery rates, and order fulfillment metrics, improving on-time delivery by 18% for retail clients.",
+      "longDescription": "Built supply chain analytics dashboards tracking inventory turnover, on-time delivery rates, and order fulfillment metrics, improving on-time delivery by 18% for retail clients at KPMG.",
+      "category": "Business Intelligence",
+      "technologies": [
+        "Tableau",
+        "SQL Server",
+        "Python",
+        "Excel"
+      ],
+      "icon": "fas fa-truck",
+      "color": "#B19CD9",
+      "image": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2024"
+      }
+    },
+    {
+      "title": "Tableau Data Visualization Suite",
+      "description": "Visualized complex data sets using Tableau to identify trends, patterns, and anomalies, improving user engagement with data by 40%.",
+      "longDescription": "Visualized complex data sets using Tableau to identify trends, patterns, and anomalies, improving user engagement with data by 40%. Created interactive dashboards for executive reporting.",
+      "category": "Data Visualization",
+      "technologies": [
+        "Tableau",
+        "SQL",
+        "Excel"
+      ],
+      "icon": "fas fa-chart-bar",
+      "color": "#FF8B94",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2023"
+      }
+    },
+    {
+      "title": "Retail Analytics – Marketing That Matters",
+      "description": "Analyzed 2,000+ retail transactions to identify customer purchase behavior and product performance trends. Built ETL pipelines using Python and automated data refresh workflows.",
+      "longDescription": "Analyzed 2,000+ retail transactions to identify customer purchase behavior and product performance trends. Built ETL pipelines using Python and automated data refresh workflows with AWS S3 and Lambda. Designed Tableau dashboards to visualize category growth, RFM segmentation, and campaign effectiveness.",
+      "category": "Data Analytics",
+      "technologies": [
+        "Python",
+        "AWS S3",
+        "AWS Lambda",
+        "Tableau"
+      ],
+      "icon": "fas fa-shopping-cart",
+      "color": "#FF6B6B",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/RiaLal/Retail-Analytics",
+      "demo": "",
+      "links": {
+        "github": "https://github.com/RiaLal/Retail-Analytics",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2025"
+      }
+    },
+    {
+      "title": "Customer Churn Prediction",
+      "description": "Developed predictive analytics model to identify customer churn patterns using machine learning basics and statistical analysis.",
+      "longDescription": "Developed predictive analytics model to identify customer churn patterns using machine learning basics and statistical analysis. Implemented data preprocessing and feature engineering pipelines.",
+      "category": "Predictive Analytics",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "icon": "fas fa-user-minus",
+      "color": "#4ECDC4",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&q=80&fit=crop",
       "featured": false,
       "github": "https://github.com/RiaLal/customer-churn-prediction",
-      "demo": "https://github.com/RiaLal/customer-churn-prediction",
+      "demo": "",
       "links": {
         "github": "https://github.com/RiaLal/customer-churn-prediction",
-        "demo": "https://github.com/RiaLal/customer-churn-prediction",
-        "live": "https://github.com/RiaLal/customer-churn-prediction"
+        "demo": "",
+        "live": ""
       },
       "stats": {
         "status": "Completed",
-        "year": "2026"
+        "year": "2024"
       }
     },
     {
-      "title": "mlops-end-to-end-project",
-      "description": "Personal development project using industry best practices",
-      "longDescription": "Personal development project using industry best practices",
-      "category": "Backend Development",
+      "title": "ETL Validation with Python Scripting",
+      "description": "Built automated ETL validation framework using Python to ensure data quality and integrity across data pipelines.",
+      "longDescription": "Built automated ETL validation framework using Python to ensure data quality and integrity across data pipelines. Implemented reconciliation and quality audit processes.",
+      "category": "Data Engineering",
       "technologies": [
-        "Jupyter Notebook",
         "Python",
-        "HTML",
-        "Shell"
+        "Pandas",
+        "SQL"
       ],
-      "icon": "fas fa-brain",
-      "color": "#A8DADC",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/mlops-end-to-end-project",
-      "demo": "https://github.com/RiaLal/mlops-end-to-end-project",
-      "links": {
-        "github": "https://github.com/RiaLal/mlops-end-to-end-project",
-        "demo": "https://github.com/RiaLal/mlops-end-to-end-project",
-        "live": "https://github.com/RiaLal/mlops-end-to-end-project"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "finances-database",
-      "description": "Personal development project using industry best practices",
-      "longDescription": "Personal development project using industry best practices",
-      "category": "Backend Development",
-      "technologies": [
-        "Jupyter Notebook",
-        "Python"
-      ],
-      "icon": "fas fa-project-diagram",
-      "color": "#B19CD9",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/finances-database",
-      "demo": "https://github.com/RiaLal/finances-database",
-      "links": {
-        "github": "https://github.com/RiaLal/finances-database",
-        "demo": "https://github.com/RiaLal/finances-database",
-        "live": "https://github.com/RiaLal/finances-database"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "data-pipelines-with-airflow",
-      "description": "Comprehensive project exploring software design patterns",
-      "longDescription": "Comprehensive project exploring software design patterns",
-      "category": "Backend Development",
-      "technologies": [
-        "Python"
-      ],
-      "icon": "fas fa-project-diagram",
-      "color": "#FF8B94",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/data-pipelines-with-airflow",
-      "demo": "https://github.com/RiaLal/data-pipelines-with-airflow",
-      "links": {
-        "github": "https://github.com/RiaLal/data-pipelines-with-airflow",
-        "demo": "https://github.com/RiaLal/data-pipelines-with-airflow",
-        "live": "https://github.com/RiaLal/data-pipelines-with-airflow"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "etl-validation-with-python-scripting",
-      "description": "Hands-on learning experience with modern frameworks",
-      "longDescription": "Hands-on learning experience with modern frameworks",
-      "category": "Backend Development",
-      "technologies": [
-        "Python"
-      ],
-      "icon": "fas fa-project-diagram",
-      "color": "#FF6B6B",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "icon": "fas fa-check-double",
+      "color": "#FFE66D",
+      "image": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=400&q=80&fit=crop",
       "featured": false,
       "github": "https://github.com/RiaLal/etl-validation-with-python-scripting",
-      "demo": "https://github.com/RiaLal/etl-validation-with-python-scripting",
+      "demo": "",
       "links": {
         "github": "https://github.com/RiaLal/etl-validation-with-python-scripting",
-        "demo": "https://github.com/RiaLal/etl-validation-with-python-scripting",
-        "live": "https://github.com/RiaLal/etl-validation-with-python-scripting"
+        "demo": "",
+        "live": ""
       },
       "stats": {
         "status": "Completed",
-        "year": "2026"
+        "year": "2024"
       }
     },
     {
-      "title": "TestCase",
-      "description": "GitHub repository: TestCase",
-      "longDescription": "GitHub repository: TestCase",
-      "category": "Software Development",
+      "title": "Data Pipelines with Airflow",
+      "description": "Designed and implemented data pipelines using Apache Airflow for automated data orchestration and workflow management.",
+      "longDescription": "Designed and implemented data pipelines using Apache Airflow for automated data orchestration and workflow management. Built scalable ETL processes for data warehousing.",
+      "category": "Data Engineering",
       "technologies": [
-        "Java"
+        "Python",
+        "Apache Airflow",
+        "SQL"
       ],
-      "icon": "fas fa-project-diagram",
-      "color": "#4ECDC4",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/TestCase",
-      "demo": "https://github.com/RiaLal/TestCase",
-      "links": {
-        "github": "https://github.com/RiaLal/TestCase",
-        "demo": "https://github.com/RiaLal/TestCase",
-        "live": "https://github.com/RiaLal/TestCase"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "SpringListener",
-      "description": "GitHub repository: SpringListener",
-      "longDescription": "GitHub repository: SpringListener",
-      "category": "Software Development",
-      "technologies": [
-        "Java"
-      ],
-      "icon": "fas fa-project-diagram",
-      "color": "#FFE66D",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/SpringListener",
-      "demo": "https://github.com/RiaLal/SpringListener",
-      "links": {
-        "github": "https://github.com/RiaLal/SpringListener",
-        "demo": "https://github.com/RiaLal/SpringListener",
-        "live": "https://github.com/RiaLal/SpringListener"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "Messaging_Test",
-      "description": "GitHub repository: Messaging_Test",
-      "longDescription": "GitHub repository: Messaging_Test",
-      "category": "Data Science",
-      "technologies": [
-        "Java",
-        "HTML"
-      ],
-      "icon": "fas fa-brain",
+      "icon": "fas fa-stream",
       "color": "#A8DADC",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "image": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&h=400&q=80&fit=crop",
       "featured": false,
-      "github": "https://github.com/RiaLal/Messaging_Test",
-      "demo": "https://github.com/RiaLal/Messaging_Test",
+      "github": "https://github.com/RiaLal/data-pipelines-with-airflow",
+      "demo": "",
       "links": {
-        "github": "https://github.com/RiaLal/Messaging_Test",
-        "demo": "https://github.com/RiaLal/Messaging_Test",
-        "live": "https://github.com/RiaLal/Messaging_Test"
+        "github": "https://github.com/RiaLal/data-pipelines-with-airflow",
+        "demo": "",
+        "live": ""
       },
       "stats": {
         "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "Kacey",
-      "description": "GitHub repository: Kacey",
-      "longDescription": "GitHub repository: Kacey",
-      "category": "Software Development",
-      "technologies": [
-        "Java",
-        "Dockerfile"
-      ],
-      "icon": "fas fa-project-diagram",
-      "color": "#B19CD9",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/Kacey",
-      "demo": "https://github.com/RiaLal/Kacey",
-      "links": {
-        "github": "https://github.com/RiaLal/Kacey",
-        "demo": "https://github.com/RiaLal/Kacey",
-        "live": "https://github.com/RiaLal/Kacey"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "GAIC",
-      "description": "GitHub repository: GAIC",
-      "longDescription": "GitHub repository: GAIC",
-      "category": "Development",
-      "technologies": [],
-      "icon": "fas fa-project-diagram",
-      "color": "#FF8B94",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/GAIC",
-      "demo": "https://github.com/RiaLal/GAIC",
-      "links": {
-        "github": "https://github.com/RiaLal/GAIC",
-        "demo": "https://github.com/RiaLal/GAIC",
-        "live": "https://github.com/RiaLal/GAIC"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "Java-demo",
-      "description": "GitHub repository: Java-demo",
-      "longDescription": "GitHub repository: Java-demo",
-      "category": "Development",
-      "technologies": [],
-      "icon": "fas fa-project-diagram",
-      "color": "#FF6B6B",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/Java-demo",
-      "demo": "https://github.com/RiaLal/Java-demo",
-      "links": {
-        "github": "https://github.com/RiaLal/Java-demo",
-        "demo": "https://github.com/RiaLal/Java-demo",
-        "live": "https://github.com/RiaLal/Java-demo"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
-      }
-    },
-    {
-      "title": "KAMM-Demo",
-      "description": "GitHub repository: KAMM-Demo",
-      "longDescription": "GitHub repository: KAMM-Demo",
-      "category": "Development",
-      "technologies": [],
-      "icon": "fas fa-project-diagram",
-      "color": "#4ECDC4",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
-      "featured": false,
-      "github": "https://github.com/RiaLal/KAMM-Demo",
-      "demo": "https://github.com/RiaLal/KAMM-Demo",
-      "links": {
-        "github": "https://github.com/RiaLal/KAMM-Demo",
-        "demo": "https://github.com/RiaLal/KAMM-Demo",
-        "live": "https://github.com/RiaLal/KAMM-Demo"
-      },
-      "stats": {
-        "status": "Completed",
-        "year": "2026"
+        "year": "2024"
       }
     }
   ]

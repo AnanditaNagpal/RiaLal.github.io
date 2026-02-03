@@ -1,43 +1,26 @@
 {
   "_instructions": "Add your education and certifications here.",
-  "sectionTitle": "Education & Certifications",
+  "sectionTitle": "Education",
   "certificationsTitle": "Certifications",
   "education": [
     {
-      "degree": "Certificate",
-      "school": "University of Illinois Chicago",
-      "institution": "University of Illinois Chicago",
-      "period": "Apr 2025",
-      "details": "",
+      "degree": "Data Analytics Bootcamp",
+      "school": "University of Illinois, Chicago",
+      "institution": "University of Illinois, Chicago",
+      "period": "Feb 2025 – Apr 2025",
+      "details": "Chicago, Illinois",
       "description": "",
       "logo": "assets/images/uic-logo.png"
     },
     {
-      "degree": "Bachelor of Engineering",
-      "school": "Visvesvaraya Technical University, India",
-      "institution": "Visvesvaraya Technical University, India",
-      "period": "Aug 2017",
-      "details": "",
+      "degree": "Bachelor of Engineering, Information Science",
+      "school": "Visvesvaraya Technological University",
+      "institution": "Visvesvaraya Technological University",
+      "period": "Aug 2013 – Jun 2017",
+      "details": "Bengaluru, India | GPA: 3.9 / 4.0",
       "description": "",
       "logo": "assets/images/vtu-logo.png"
     }
   ],
-  "certifications": [
-    {
-      "title": "Microsoft Certified Azure AI Engineer – Associate",
-      "name": "Microsoft Certified Azure AI Engineer – Associate",
-      "issuer": "Microsoft",
-      "date": "Aug 2024",
-      "icon": "fas fa-certificate",
-      "logo": "assets/images/microsoft-logo.png"
-    },
-    {
-      "title": "Microsoft Certified Azure AI Fundamentals",
-      "name": "Microsoft Certified Azure AI Fundamentals",
-      "issuer": "Microsoft",
-      "date": "Jul 2024",
-      "icon": "fas fa-certificate",
-      "logo": "assets/images/microsoft-logo.png"
-    }
-  ]
+  "certifications": []
 }

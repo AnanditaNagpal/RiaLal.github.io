@@ -3,32 +3,32 @@
   "sectionTitle": "About Me",
   "image": "assets/images/profile.jpg",
   "paragraphs": [
-    "Analytical and results-driven Data Analyst with 2 years of experience in data transformation, automation, and visualization across diverse business environments. Proficient in SQL, Python, and Tableau with hands-on expertise using Snowflake, Databricks, Redshift, and BigQuery for large-scale analytics.",
-    "Experienced in designing optimized data workflows using AWS services (S3, Lambda, Glue, Redshift) and PostgreSQL performance tuning. Skilled in data storytelling, statistical analysis, and delivering actionable insights that drive informed decision-making and operational efficiency."
+    "Data Analyst with extensive experience delivering business intelligence solutions across consulting, enterprise, and SaaS environments. Designed and deployed logistics performance dashboards and built over 40 executive dashboards for 15+ clients, driving data-driven decisions.",
+    "Proficient in SQL, Python, Power BI, Tableau, and Excel, with expertise in automating reporting and improving data quality. Skilled in ETL pipelines, data warehousing, and early-stage data engineering. Passionate about transforming complex data into actionable insights that support impactful business outcomes."
   ],
   "statistics": [
     {
-      "icon": "fas fa-project-diagram",
-      "value": "14+",
-      "label": "Projects Completed",
+      "icon": "fas fa-chart-bar",
+      "value": "40+",
+      "label": "Dashboards Built",
       "color": "#FF6B6B"
     },
     {
       "icon": "fas fa-briefcase",
-      "value": "3+",
+      "value": "7+",
       "label": "Years Experience",
       "color": "#4ECDC4"
     },
     {
-      "icon": "fas fa-code",
-      "value": "29+",
-      "label": "Technologies",
+      "icon": "fas fa-users",
+      "value": "15+",
+      "label": "Clients Served",
       "color": "#FFE66D"
     },
     {
-      "icon": "fas fa-award",
-      "value": "2+",
-      "label": "Certifications",
+      "icon": "fas fa-database",
+      "value": "2M+",
+      "label": "Records Processed",
       "color": "#A8DADC"
     }
   ]

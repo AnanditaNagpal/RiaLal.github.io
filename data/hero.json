@@ -2,24 +2,24 @@
   "_instructions": "Hero section content.",
   "greeting": "Hi, I'm",
   "name": "Ria Lal Kurisinkal",
-  "title": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
-  "summary": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms with 3+ years of experience specializing in Python, SQL, Shell.",
+  "title": "Data Analyst | Business Intelligence Analyst | Business Analyst",
+  "summary": "Data Analyst with 7+ years of experience delivering business intelligence solutions across consulting, enterprise, and SaaS environments. Built 40+ executive dashboards for 15+ clients, driving data-driven decisions.",
   "avatarUrl": "assets/images/profile.png",
-  "tagline": "Engineer | Data Analyst/Engineer | Business Analyst/Intelligence & Data Platforms",
+  "tagline": "Transforming Data into Actionable Business Insights",
   "highlights": [
     {
       "icon": "fas fa-briefcase",
-      "text": "3+ Years Experience",
+      "text": "7+ Years Experience",
       "color": "#FF6B6B"
     },
     {
-      "icon": "fas fa-project-diagram",
-      "text": "14+ Projects Completed",
+      "icon": "fas fa-chart-bar",
+      "text": "40+ Dashboards Built",
       "color": "#4ECDC4"
     },
     {
-      "icon": "fas fa-code",
-      "text": "Technical Expertise",
+      "icon": "fas fa-users",
+      "text": "15+ Clients Served",
       "color": "#FFE66D"
     }
   ],
@@ -49,7 +49,7 @@
   "socialLinks": [
     {
       "platform": "Email",
-      "url": "mailto:riajoyal20@gmail.com",
+      "url": "mailto:rialalkurisinkal38@gmail.com",
       "icon": "fas fa-envelope"
     }
   ],
